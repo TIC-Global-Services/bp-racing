@@ -99,7 +99,10 @@ void main() {
   vec4 c = texture2D(map, vUv);
   // The eraser: crossfade to the bare face wherever the brush mask is painted.
   if (erase > 0.5) {
-    float m = texture2D(brush, vUv).a;
+    // Five taps smooth the steps of the small mask into a soft edge.
+    vec2 o = vec2(0.008, 0.008);
+    float m = (texture2D(brush, vUv).a * 2.0 + texture2D(brush, vUv + o).a + texture2D(brush, vUv - o).a
+      + texture2D(brush, vUv + vec2(o.x, -o.y)).a + texture2D(brush, vUv - vec2(o.x, -o.y)).a) / 6.0;
     if (m > 0.0) c = mix(c, texture2D(face, (vUv - align.xy) / align.z), m);
   }
   gl_FragColor = vec4(min(c.rgb * vShade, vec3(c.a)), c.a);

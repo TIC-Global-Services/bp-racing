@@ -17,12 +17,23 @@ export function faceAlignment(frame: number) {
 }
 
 const TRAIL_MS = 800;
-const AUTO_TRAIL_MS = 350;
+const AUTO_TRAIL_MS = 750;
 const BURST_MS = 1400;
 const MASK_SCALE = 0.2; // the mask is drawn small: cheap, and soft when scaled up
 const IDLE_MS = 1600; // without input for this long, the auto eraser takes over
-const SWEEP_MS = 1100; // one automatic swipe across the eyes
+const SWEEP_MS = 1500; // one automatic Z
 const REST_MS = 2600; // the helmet closes before the next one
+
+// The three strokes of the Z: x is an offset from the centre, y a height, both
+// in frame heights. `end` is the share of the sweep at which the stroke is done.
+type Leg = { end: number; from: [number, number]; to: [number, number]; bow: number };
+const Z: Leg[] = [
+  { end: 0.32, from: [-0.15, 0.4], to: [0.15, 0.385], bow: -0.014 },
+  { end: 0.38, from: [0.15, 0.385], to: [0.15, 0.385], bow: 0 },
+  { end: 0.64, from: [0.15, 0.385], to: [-0.13, 0.53], bow: 0.01 },
+  { end: 0.7, from: [-0.13, 0.53], to: [-0.13, 0.53], bow: 0 },
+  { end: 1, from: [-0.13, 0.53], to: [0.14, 0.515], bow: 0.016 },
+];
 
 export function createReveal() {
   const mask = document.createElement("canvas");
@@ -40,7 +51,9 @@ export function createReveal() {
     if (points.length > 90) points = points.slice(-90);
   };
 
-  // A small window that crosses the eyes once; it never opens the whole face.
+  // Wipes a "Z" across the visor the way a hand would: quick strokes that ease
+  // in and out, a beat at each corner, slightly bowed and never twice the same.
+  // The brush stays narrow, so the whole face is never open at once.
   const auto = (now: number, width: number, height: number) => {
     if (held || now - lastInput < IDLE_MS) {
       autoStart = 0;
@@ -54,13 +67,20 @@ export function createReveal() {
     const pass = Math.floor(since / (SWEEP_MS + REST_MS));
     const t = (since % (SWEEP_MS + REST_MS)) / SWEEP_MS;
     if (t > 1) return;
-    const e = t * t * (3 - 2 * t);
-    const dir = pass % 2 ? -1 : 1;
-    const x = width * 0.5 + dir * (e - 0.5) * height * 0.28;
-    const y = height * (0.41 - Math.sin(e * Math.PI) * 0.015);
+    const k = Z.findIndex((leg) => t <= leg.end);
+    const leg = Z[k];
+    const begin = k ? Z[k - 1].end : 0;
+    const u = (t - begin) / (leg.end - begin);
+    const e = u < 0.5 ? 4 * u ** 3 : 1 - (-2 * u + 2) ** 3 / 2;
+    const bow = Math.sin(e * Math.PI) * leg.bow;
+    const wobble = Math.sin(pass * 2.4 + k) * 0.008;
+    const x = width * 0.5 + (leg.from[0] + (leg.to[0] - leg.from[0]) * e) * height;
+    const y = (leg.from[1] + (leg.to[1] - leg.from[1]) * e + bow + wobble) * height;
     const last = points[points.length - 1];
     if (!last || now - last.born > 200) stroke++;
-    add(x, y, height * 0.052 * Math.sin(t * Math.PI), now, AUTO_TRAIL_MS);
+    // Pressure: lands light, lifts light.
+    const pressure = Math.min(1, t * 7, (1 - t) * 7 + 0.25);
+    add(x, y, height * 0.058 * (0.35 + 0.65 * pressure), now, AUTO_TRAIL_MS);
   };
 
   const paintMask = (m: CanvasRenderingContext2D, width: number, height: number, now: number) => {
