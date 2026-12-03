@@ -3,8 +3,8 @@
 // cursor and a light follows.
 
 const GRID = 56;
-const HEAD_YAW = 0.07; // radians at full cursor travel
-const TORSO_YAW = 0.07;
+const HEAD_YAW = 0.02; // radians at full cursor travel
+const TORSO_YAW = 0.02;
 const HEAD_PITCH = 0.05;
 const NECK = 0.76; // pivot height, as a fraction of the frame
 const CAMERA = 2.4; // camera distance in frame heights
