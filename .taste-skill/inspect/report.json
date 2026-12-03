@@ -1,0 +1,1795 @@
+{
+ "url": "http://localhost:3123",
+ "at": "2026-12-03T11:45:15.171Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.99,
+    0.99,
+    0.2,
+    1,
+    0.69,
+    0.75,
+    0.93,
+    0.84
+   ],
+   "motion": {
+    "elements": 22,
+    "css": 2,
+    "transitions": 20,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 6407,
+     "screens": 7.1,
+     "words": 106,
+     "img": 3,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "0001.webp",
+      "go-kart-race-track-geograph-org-uk.jpg",
+      "race-tyres-20652571299.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BALA PRASATH",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 193,
+     "vw": 13.4,
+     "font": "Epilogue",
+     "weight": 900,
+     "tracking": -0.04,
+     "leading": 0.85,
+     "upper": true,
+     "italic": true,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.96,
+     "top": 136,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BALA PRASATH",
+     "words": 2,
+     "lines": 1,
+     "size": 193,
+     "font": "Epilogue"
+    },
+    "headings": [
+     {
+      "text": "BALA PRASATH",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 193,
+      "vw": 13.4,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.85,
+      "upper": true,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 136,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "The driver",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 4298,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bala Prasath started in rental karts and now races single seaters for BP Racing. Brake late, bring it home.",
+      "words": 19,
+      "chars": 107,
+      "lines": 3,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Epilogue",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.47,
+      "top": 4298,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "The 2026 season",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 5386,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "14",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 5518,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 5651,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 5784,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 5884,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "212",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 80,
+      "vw": 5.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 5984,
+      "tag": "dt",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 3,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Epilogue",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      16,
+      19,
+      26,
+      34,
+      80,
+      193
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Epilogue",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.3
+     },
+     "measureChars": 80,
+     "max": {
+      "size": 193,
+      "vw": 13.4,
+      "font": "Epilogue",
+      "text": "Bala"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#101114",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.11,
+      "l": 0.07
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#ff8000",
+       "top": 0,
+       "hsl": {
+        "h": 30,
+        "s": 1,
+        "l": 0.5
+       }
+      },
+      {
+       "color": "#f5f5f3",
+       "top": 5227,
+       "hsl": {
+        "h": 60,
+        "s": 0.09,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f5f5f3",
+       "share": 0.58
+      },
+      {
+       "color": "#101114",
+       "share": 0.39
+      },
+      {
+       "color": "#ff8000",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#101114",
+      "hsl": {
+       "h": 225,
+       "s": 0.11,
+       "l": 0.07
+      },
+      "fg": "#ff8000"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 61,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Sponsor the season"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": true,
+     "height": 900,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "epilogue"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 6407,
+    "margins": {
+     "left": 32,
+     "right": 25
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 4140,
+      "words": 19,
+      "media": 1,
+      "middle": 65,
+      "heading": {
+       "text": "Bala",
+       "size": 193,
+       "tag": "h1"
+      },
+      "left": 32,
+      "right": 25,
+      "textLeft": 32,
+      "textRight": 25,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section#driver.sec.driver",
+      "tag": "section",
+      "top": 4140,
+      "height": 1087,
+      "words": 21,
+      "media": 1,
+      "middle": 300,
+      "heading": {
+       "text": "The driver",
+       "size": 80,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 56,
+      "textLeft": 32,
+      "textRight": 56,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#season.sec.season",
+      "tag": "section",
+      "top": 5227,
+      "height": 1028,
+      "words": 25,
+      "media": 1,
+      "middle": 153,
+      "heading": {
+       "text": "The 2026 season",
+       "size": 80,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 18,
+      "textLeft": 32,
+      "textRight": 753,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.foot",
+      "tag": "footer",
+      "top": 6255,
+      "height": 152,
+      "words": 38,
+      "media": 0,
+      "middle": 653,
+      "heading": null,
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 5084,
+      "height": 296
+     }
+    ],
+    "h1s": [
+     {
+      "text": "BALA PRASATH",
+      "size": 193,
+      "top": 136,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 32,
+      "n": 3
+     },
+     {
+      "x": 573,
+      "n": 1
+     },
+     {
+      "x": 728,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 34,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    1,
+    1,
+    0.27,
+    1,
+    0.74,
+    0.88,
+    0.85
+   ],
+   "motion": {
+    "elements": 24,
+    "css": 2,
+    "transitions": 22,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 7150,
+     "screens": 7,
+     "words": 103,
+     "img": 3,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "0001.webp",
+      "go-kart-race-track-geograph-org-uk.jpg",
+      "race-tyres-20652571299.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BALA PRASATH",
+     "words": 2,
+     "chars": 12,
+     "lines": 2,
+     "size": 133.1,
+     "vw": 17.3,
+     "font": "Epilogue",
+     "weight": 900,
+     "tracking": -0.04,
+     "leading": 0.85,
+     "upper": true,
+     "italic": true,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 1,
+     "top": 50,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BALA PRASATH",
+     "words": 2,
+     "lines": 2,
+     "size": 133.1,
+     "font": "Epilogue"
+    },
+    "headings": [
+     {
+      "text": "BALA PRASATH",
+      "words": 2,
+      "chars": 12,
+      "lines": 2,
+      "size": 133.1,
+      "vw": 17.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.85,
+      "upper": true,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 50,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "The driver",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 53,
+      "vw": 6.9,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 4795,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bala Prasath started in rental karts and now races single seaters for BP Racing. Brake late, bring it home.",
+      "words": 19,
+      "chars": 107,
+      "lines": 3,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Epilogue",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 4893,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "The 2026 season",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 53,
+      "vw": 6.9,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 5714,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "14",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 53,
+      "vw": 6.9,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 5820,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 53,
+      "vw": 6.9,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 5927,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 53,
+      "vw": 6.9,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 6034,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 53,
+      "vw": 6.9,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 6107,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "212",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 53,
+      "vw": 6.9,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 6180,
+      "tag": "dt",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 3,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Epilogue",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      16,
+      18,
+      23,
+      26,
+      53,
+      133
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Epilogue",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.3
+     },
+     "measureChars": 80,
+     "max": {
+      "size": 133.1,
+      "vw": 17.3,
+      "font": "Epilogue",
+      "text": "Bala"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#101114",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.11,
+      "l": 0.07
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#ff8000",
+       "top": 0,
+       "hsl": {
+        "h": 30,
+        "s": 1,
+        "l": 0.5
+       }
+      },
+      {
+       "color": "#f5f5f3",
+       "top": 5630,
+       "hsl": {
+        "h": 60,
+        "s": 0.09,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f5f5f3",
+       "share": 0.59
+      },
+      {
+       "color": "#101114",
+       "share": 0.38
+      },
+      {
+       "color": "#ff8000",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#101114",
+      "hsl": {
+       "h": 225,
+       "s": 0.11,
+       "l": 0.07
+      },
+      "fg": "#ff8000"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Sponsor the season"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.58
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 1024,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "epilogue",
+     "epilogue fallback"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 7150,
+    "margins": {
+     "left": 17,
+     "right": 33
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 4710,
+      "words": 16,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Bala",
+       "size": 133,
+       "tag": "h1"
+      },
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 17,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section#driver.sec.driver",
+      "tag": "section",
+      "top": 4710,
+      "height": 919,
+      "words": 21,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "The driver",
+       "size": 53,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 64,
+      "textLeft": 17,
+      "textRight": 114,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#season.sec.season",
+      "tag": "section",
+      "top": 5630,
+      "height": 1329,
+      "words": 25,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "The 2026 season",
+       "size": 53,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 317,
+      "textLeft": 17,
+      "textRight": 317,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.foot",
+      "tag": "footer",
+      "top": 6958,
+      "height": 192,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 17,
+      "right": 152,
+      "textLeft": 17,
+      "textRight": 152,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BALA PRASATH",
+      "size": 133,
+      "top": 50,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 17,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 26,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.97,
+    0.97,
+    0.21,
+    1,
+    0.75,
+    0.8,
+    0.91
+   ],
+   "motion": {
+    "elements": 24,
+    "css": 2,
+    "transitions": 22,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 5740,
+     "screens": 6.8,
+     "words": 103,
+     "img": 3,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "0001.webp",
+      "go-kart-race-track-geograph-org-uk.jpg",
+      "race-tyres-20652571299.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BALA PRASATH",
+     "words": 2,
+     "chars": 12,
+     "lines": 2,
+     "size": 76.1,
+     "vw": 19.5,
+     "font": "Epilogue",
+     "weight": 900,
+     "tracking": -0.04,
+     "leading": 0.85,
+     "upper": true,
+     "italic": true,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 1,
+     "top": 46,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BALA PRASATH",
+     "words": 2,
+     "lines": 2,
+     "size": 76.1,
+     "font": "Epilogue"
+    },
+    "headings": [
+     {
+      "text": "BALA PRASATH",
+      "words": 2,
+      "chars": 12,
+      "lines": 2,
+      "size": 76.1,
+      "vw": 19.5,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.85,
+      "upper": true,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 46,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "The driver",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3962,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Bala Prasath started in rental karts and now races single seaters for BP Racing. Brake late, bring it home.",
+      "words": 19,
+      "chars": 107,
+      "lines": 5,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Epilogue",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.3,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.75,
+      "top": 4048,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "The 2026 season",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4623,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "14",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 4717,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "4",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 4808,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 4900,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 4962,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "212",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 5023,
+      "tag": "dt",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 5,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Epilogue",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      16,
+      18,
+      20,
+      22,
+      40,
+      76
+     ],
+     "sizeCount": 6,
+     "notLoaded": [],
+     "body": {
+      "font": "Epilogue",
+      "size": 22.4,
+      "leading": 1.3,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 17.3
+     },
+     "measureChars": 26,
+     "max": {
+      "size": 76.1,
+      "vw": 19.5,
+      "font": "Epilogue",
+      "text": "Bala"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.03,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#101114",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.11,
+      "l": 0.07
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#ff8000",
+       "top": 0,
+       "hsl": {
+        "h": 30,
+        "s": 1,
+        "l": 0.5
+       }
+      },
+      {
+       "color": "#f5f5f3",
+       "top": 4543,
+       "hsl": {
+        "h": 60,
+        "s": 0.09,
+        "l": 0.96
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#f5f5f3",
+       "share": 0.59
+      },
+      {
+       "color": "#101114",
+       "share": 0.38
+      },
+      {
+       "color": "#ff8000",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#101114",
+      "hsl": {
+       "h": 225,
+       "s": 0.11,
+       "l": 0.07
+      },
+      "fg": "#ff8000"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Sponsor the season"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.58
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 844,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "epilogue"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 5740,
+    "margins": {
+     "left": 9,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 3882,
+      "words": 16,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Bala",
+       "size": 76,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "section#driver.sec.driver",
+      "tag": "section",
+      "top": 3882,
+      "height": 660,
+      "words": 21,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "The driver",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 9,
+      "right": 73,
+      "textLeft": 16,
+      "textRight": 80,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#season.sec.season",
+      "tag": "section",
+      "top": 4543,
+      "height": 957,
+      "words": 25,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "The 2026 season",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 7,
+      "right": 7,
+      "textLeft": 16,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.foot",
+      "tag": "footer",
+      "top": 5500,
+      "height": 240,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 22,
+      "textLeft": 16,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BALA PRASATH",
+      "size": 76,
+      "top": 46,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 5
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 22,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 3 picture(s) on the page (3 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "name-only-title",
+   "width": 1440,
+   "message": "The h1 is a bare name (\"BALA PRASATH\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"BALA\" (screen 4, 100% hidden); \"PRASATH\" (screen 4, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground."
+  },
+  {
+   "level": "WARN",
+   "id": "pinned-over-picture",
+   "width": 1440,
+   "message": "Pinned large text slides across pictures while the page scrolls: \"BALA\" (screen 4, 100% over a picture); \"PRASATH\" (screen 4, 100% over a picture)",
+   "fix": "Jurors read a pinned title crossing drawings or photographs as a collision. Keep the pictures in the column the title does not occupy, or unpin it."
+  },
+  {
+   "level": "WARN",
+   "id": "long-pin",
+   "width": 1440,
+   "message": "The same large text stays on screen for 4 screens in a row: \"BALA PRASATH\"",
+   "fix": "A pinned element earns two screens, and something must change at each. Shorten the run or give every screen its own content."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 768,
+   "message": "The margins differ: 17px on the left, 33px on the right, at 768px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "statement-length",
+   "width": 390,
+   "message": "1 large-set statement(s) run past 4 lines at 390px: \"Bala Prasath started in rental karts and…\" → 5 lines at 22.4px",
+   "fix": "A statement set large is about 30 words. Cut it, or set the rest as ordinary body text."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/mano/Projects/pitshop/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/Users/mano/Projects/pitshop/.taste-skill/inspect/desktop-page-01.jpg",
+    "/Users/mano/Projects/pitshop/.taste-skill/inspect/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/mano/Projects/pitshop/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/Users/mano/Projects/pitshop/.taste-skill/inspect/tablet-page-01.jpg",
+    "/Users/mano/Projects/pitshop/.taste-skill/inspect/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/mano/Projects/pitshop/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/Users/mano/Projects/pitshop/.taste-skill/inspect/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
